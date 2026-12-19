@@ -125,17 +125,21 @@ a {
     margin-top:5%;
     margin-left:50px;
     margin-right:50px;
-
-    
 }
 
 .website_container .content .section{
-    margin:0;
+    
+    background-color: rgba(0, 0, 0, 0.4);
+    margin:20px;
+    padding:5px;
 }
 
 .website_container .content .section h1{
     font-size:20px;
     margin:0;
+    
+    background-color: rgba(0, 0, 0, 0.6);
+    padding:5px;
 }
 
 .website_container .content .section p{
