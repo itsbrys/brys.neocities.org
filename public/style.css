@@ -6,9 +6,19 @@
 
 /* Background */
 body {
+
+    background-color: black;
+    padding:0;
+    margin:0;
+
     background-image: url("img/longhorn_bg.jpg");
-    background-size: cover;
-    background-position: top;
+    background-size:cover;
+    min-width: 1749px;
+    min-height: 984px;
+
+    overflow:hidden;
+
+    background-position: top center;
     background-repeat: no-repeat;
 }
 
@@ -58,6 +68,7 @@ a {
     width: 80%;
     height: 100%;
     flex-shrink: 0;
+
 }
 
 .website_container .main_header .text .title {
@@ -78,11 +89,23 @@ a {
     white-space: nowrap;
 }
 
-.website_container .main_header img { 
+.image_box {
     position:relative;
-    bottom: 0;
-    width: 60px;
-    height: 134px;
+    right:12%;
+    bottom:-10%;
+    width:80px;
+    height:150px;
+
+    display:flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.website_container .main_header img { 
+    max-width: 100%;
+    max-height:100%;
+    width:auto;
+    height:auto;
 }
 
 .website_container .navbar .links {
