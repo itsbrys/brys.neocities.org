@@ -1,15 +1,11 @@
-
 @font-face {
     font-family: "KHMenu";
     src: url("fonts/KHMenu.woff2") format("woff2");
 }
 
-/* Background */
 body {
 
     background-color: black;
-    padding:0;
-    margin:0;
 
     background-image: url("img/longhorn_bg.jpg");
     background-size:cover;
@@ -17,8 +13,6 @@ body {
     min-height: 984px;
 
     overflow:hidden;
-
-    background-position: top center;
     background-repeat: no-repeat;
 }
 
@@ -40,28 +34,28 @@ a {
     max-width: 1200px;
     max-height: 870px;
 
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
 
     margin: auto;
     overflow-y: auto;
     scrollbar-width: none;
 }
 
-.website_container .main_header {
+.main_header {
     display: flex;
     flex-direction: row;
-    align-items: center;
+    align-items:center;
     justify-content: flex-start;
     width: auto;
     height: 150px;
     margin: 10px auto;
 }
 
-.website_container .main_header .text {
+.main_header .text {
     position: relative;
     display: flex;
     flex-direction: column;
@@ -71,7 +65,7 @@ a {
 
 }
 
-.website_container .main_header .text .title {
+.main_header .text .title {
     position: relative;
     top: 25%;
     margin: 0;
@@ -79,7 +73,7 @@ a {
     white-space: nowrap;
 }
 
-.website_container .main_header .text .caption {
+.main_header .text .caption {
     position: relative;
     
     font-size:10px;
@@ -101,14 +95,14 @@ a {
     align-items: flex-start;
 }
 
-.website_container .main_header img { 
+.main_header img { 
     max-width: 100%;
     max-height:100%;
     width:auto;
     height:auto;
 }
 
-.website_container .navbar .links {
+.navbar .links {
     width: 80%;
 
     display: flex;
@@ -145,20 +139,20 @@ a {
 }
 
 
-.website_container .content {
+.content {
     margin-top:5%;
     margin-left:50px;
     margin-right:50px;
 }
 
-.website_container .content .section{
+.content .section{
     
     background-color: rgba(0, 0, 0, 0.4);
     margin:20px;
     padding:5px;
 }
 
-.website_container .content .section h1{
+.content .section h1{
     font-size:20px;
     margin:0;
     
@@ -166,7 +160,7 @@ a {
     padding:5px;
 }
 
-.website_container .content .section p{
+.content .section p{
     margin:0;
 }
 
@@ -195,7 +189,7 @@ a {
 
 .writing_button .title {
     margin: 0;
-    padding-left: 5px;
+    padding-left: 8px;
 
     flex: 1;
     min-width: 0;
