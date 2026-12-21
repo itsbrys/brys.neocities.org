@@ -87,12 +87,12 @@ a {
     position:relative;
     right:12%;
     bottom:-10%;
-    width:80px;
+    width:60px;
     height:150px;
 
     display:flex;
-    justify-content: flex-start;
-    align-items: flex-start;
+    justify-content: flex-end;
+    align-items: flex-end;
 }
 
 .main_header img { 
